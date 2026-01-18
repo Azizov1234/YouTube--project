@@ -1,0 +1,169 @@
+2026-01-16T03:11:25.905Z---POST---/send---TypeError: Cannot destructure property 'email' of 'req.body' as it is undefined.
+    at file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/server.js:23:12
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:291:5)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:688:15
+2026-01-16T03:12:25.828Z---POST---/send---TypeError: Cannot destructure property 'email' of 'req.body' as it is undefined.
+    at file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/server.js:23:12
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:291:5)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:688:15
+2026-01-16T03:12:27.190Z---POST---/send---TypeError: Cannot destructure property 'email' of 'req.body' as it is undefined.
+    at file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/server.js:23:12
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:291:5)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:688:15
+2026-01-16T03:14:08.275Z---POST---/send---TypeError: Cannot destructure property 'email' of 'req.body' as it is undefined.
+    at file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/server.js:23:12
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:291:5)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:688:15
+2026-01-16T03:14:19.121Z---POST---/send---TypeError: Cannot destructure property 'email' of 'req.body' as it is undefined.
+    at file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/server.js:23:12
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:291:5)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:688:15
+2026-01-16T03:14:25.821Z---POST---/send---TypeError: Cannot destructure property 'email' of 'req.body' as it is undefined.
+    at file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/server.js:23:12
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:291:5)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:688:15
+2026-01-16T03:14:27.299Z---POST---/send---TypeError: Cannot destructure property 'email' of 'req.body' as it is undefined.
+    at file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/server.js:23:12
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:291:5)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:688:15
+2026-01-16T03:15:18.887Z---POST---/send---TypeError: Cannot destructure property 'email' of 'req.body' as it is undefined.
+    at file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/server.js:23:12
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:291:5)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:688:15
+2026-01-16T03:15:21.751Z---POST---/send---TypeError: Cannot destructure property 'email' of 'req.body' as it is undefined.
+    at file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/server.js:23:12
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:291:5)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:688:15
+2026-01-16T03:15:28.274Z---POST---/send---TypeError: Cannot destructure property 'email' of 'req.body' as it is undefined.
+    at file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/server.js:23:12
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:291:5)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:688:15
+2026-01-16T03:15:28.877Z---POST---/send---TypeError: Cannot destructure property 'email' of 'req.body' as it is undefined.
+    at file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/server.js:23:12
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:295:15
+    at processParams (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:582:12)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:291:5)
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:688:15
+2026-01-16T09:47:05.468Z---POST---/api/register---ReferenceError: fs is not defined
+    at UsersService.register (file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/service/users.service.js:14:19)
+    at register (file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/controller/users.controller.js:7:44)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at register (file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/middleware/validation.js:11:9)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+2026-01-16T09:48:16.508Z---POST---/api/register---SyntaxError: "undefined" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at UsersService.register (file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/service/users.service.js:15:18)
+    at register (file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/controller/users.controller.js:7:44)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at register (file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/middleware/validation.js:11:9)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:435:11)
+2026-01-16T09:49:21.788Z---POST---/api/register---SyntaxError: "undefined" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at UsersService.register (file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/service/users.service.js:15:18)
+    at register (file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/controller/users.controller.js:7:44)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at register (file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/middleware/validation.js:11:9)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:117:3)
+    at handle (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\index.js:435:11)
+2026-01-16T10:11:40.477Z---POST---/api/register---error: INSERT has more target columns than expressions
+    at C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async UsersService.register (file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/service/users.service.js:43:24)
+    at async register (file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/controller/users.controller.js:7:25)
+2026-01-18T17:02:29.976Z---POST---/api/files---TypeError: Cannot destructure property 'file' of 'req.files' as it is null.
+    at FilesService.createFile (file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/service/files.service.js:14:16)
+    at createFile (file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/controller/files.controller.js:7:44)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at createFile (file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/middleware/validation.js:33:9)
+    at Layer.handleRequest (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\layer.js:152:17)
+    at next (C:\Users\HP\OneDrive\Documents\FullStack\3 oy\Youtube\backend\node_modules\router\lib\route.js:157:13)
+    at default (file:///C:/Users/HP/OneDrive/Documents/FullStack/3%20oy/Youtube/backend/src/middleware/checkToken.js:35:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
